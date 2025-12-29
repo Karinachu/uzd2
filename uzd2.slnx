@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="uzd2/uzd2.vcxproj" Id="9e818897-b627-4a67-b300-099a052163d7" />
+</Solution>
